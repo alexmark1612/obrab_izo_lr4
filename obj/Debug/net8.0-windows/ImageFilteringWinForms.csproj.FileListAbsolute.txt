@@ -1,0 +1,14 @@
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\bin\Debug\net8.0-windows\ImageFilteringWinForms.exe
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\bin\Debug\net8.0-windows\ImageFilteringWinForms.deps.json
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\bin\Debug\net8.0-windows\ImageFilteringWinForms.runtimeconfig.json
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\bin\Debug\net8.0-windows\ImageFilteringWinForms.dll
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\bin\Debug\net8.0-windows\ImageFilteringWinForms.pdb
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ImageFilteringWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ImageFilteringWinForms.AssemblyInfoInputs.cache
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ImageFilteringWinForms.AssemblyInfo.cs
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ImageFilteringWinForms.csproj.CoreCompileInputs.cache
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ImageFilteringWinForms.dll
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\refint\ImageFilteringWinForms.dll
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ImageFilteringWinForms.pdb
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ImageFilteringWinForms.genruntimeconfig.cache
+C:\Users\alexm\projects\stsoi\lab4\ImageFilteringWinForms\obj\Debug\net8.0-windows\ref\ImageFilteringWinForms.dll
